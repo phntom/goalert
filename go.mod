@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/go-faster/errors v0.8.0
 	github.com/go-test/deep v1.1.2
-	github.com/gotd/td v0.163.0
+	github.com/gotd/td v0.180.0
 	github.com/mattermost/mattermost/server/public v0.6.1
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/prometheus/client_golang v1.25.0
@@ -75,7 +75,6 @@ require (
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/metric v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
-	go.uber.org/atomic v1.12.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.28.0 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
