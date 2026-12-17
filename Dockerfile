@@ -1,5 +1,5 @@
 # Build stage: pinned Go toolchain matching go.mod.
-FROM golang:1.27.4-alpine3.24 AS builder
+FROM golang:1.27.5-alpine3.24 AS builder
 WORKDIR /app
 # Cache dependencies first; go.mod/go.sum are authoritative (never `go mod tidy` in a build).
 COPY go.mod go.sum ./
